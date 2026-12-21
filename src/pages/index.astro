@@ -3,7 +3,6 @@ import BaseLayout from "../layouts/BaseLayout.astro";
 import Picture from "../components/Picture.astro";
 import RiverMap from "../components/RiverMap.astro";
 import LiveWeather from "../components/LiveWeather.astro";
-import WeatherSkeleton from "../components/WeatherSkeleton.astro";
 import SeasonalStrategy from "../components/SeasonalStrategy.astro";
 import AudienceRoutes from "../components/AudienceRoutes.astro";
 import VisitorFacilities from "../components/VisitorFacilities.astro";
@@ -197,9 +196,7 @@ const alternates = [
     </div>
   </section>
 
-  <LiveWeather server:defer>
-    <WeatherSkeleton slot="fallback" />
-  </LiveWeather>
+  <LiveWeather />
 
   <section class="section-pad bg-cream">
     <div class="site-shell">

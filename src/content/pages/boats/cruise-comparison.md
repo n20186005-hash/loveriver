@@ -28,6 +28,14 @@ duration: "3 分鐘讀完"
 
 貢多拉的尺度與歌唱氛圍更有儀式感。如果同行者容易暈船、怕晃或不喜歡被注目，愛之船反而可能更自在。
 
+### 想先安排貢多拉船票？
+
+也可以到現場詢問售票與候船。若想先在線上看票券，可查 Klook 的愛河貢多拉船票；這不適用於愛之船。請依所選票券核對兌換方式、集合點與船方公告，購票不代表當天一定開航。
+
+本站是獨立的旅遊指南，不是售票或營運單位。點擊連結後會前往 Klook，後續由 Klook 依其隱私政策處理；若透過此連結購票，本站可能獲得佣金。
+
+<a rel="sponsored" href="https://affiliate.klook.com/redirect?aid=149475&amp;aff_adid=1690672&amp;k_site=https%3A%2F%2Fwww.klook.com%2Fzh-TW%2Factivity%2F54059-love-river-gondola-experience-kaohsiung%2F">查看 Klook 愛河貢多拉船票</a>
+
 ## 只想拍夜景
 
 兩種船都能提供水面視角，但拍攝難度也比岸上高。若你帶腳架、長焦或追求穩定構圖，先在岸上完成主要照片，再把遊船當作體驗。

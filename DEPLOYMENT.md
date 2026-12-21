@@ -1,6 +1,6 @@
 # Cloudflare Workers 上線設定
 
-本站部署在 Cloudflare Workers。內容頁在建置時預先產生為靜態資源，只有需要即時資料的模組（即時氣象與 7 日預報）在請求時於 Workers 上算繪，並寫入邊緣快取。沒有資料庫、會員、環境變數或任何金鑰需求。
+本站部署在 Cloudflare Workers。內容頁在建置時預先產生為靜態資源。首頁以外部連結提供中央氣象署的高雄市預報和環境部空氣品質資訊，不在本站載入即時天氣，不需要氣象金鑰。
 
 ## 環境需求
 
@@ -54,7 +54,7 @@ pnpm dev        # astro dev，於本機模擬 Workers 執行環境
 pnpm preview    # wrangler dev，以實際 Workers 執行期啟動
 ```
 
-即時氣象模組在 `astro dev` 下會直接向外部取得資料；在 Workers 執行環境中則優先使用邊緣快取。
+預報與空品使用外部連結；本機預覽與正式站均不會代讀氣象資料。
 
 ## 快取與標頭
 
@@ -99,7 +99,7 @@ https://developers.cloudflare.com/web-analytics/get-started/
 
 1. 確認 `https://loveriver.org/` 為唯一正式網域。
 2. 以 `curl -I https://www.loveriver.org/transport/` 確認回傳 `301` 且 `Location` 為 `https://loveriver.org/transport/`；`www` 任一子路徑都應保留原路徑。
-3. 開啟首頁，確認即時氣象區塊在天氣骨架之後正常替換為實際內容。
+3. 開啟首頁，確認高雄市預報與空氣品質連結可讀。
 4. 檢查 `/_server-islands/` 的回應標頭帶有預期的快取時間。
 5. 將 `https://loveriver.org/sitemap-index.xml` 提交至 Google Search Console，並建立網域資源。
 6. 驗證 `robots.txt`、canonical、Open Graph 圖片與結構化資料；用 Rich Results Test 確認 `TouristAttraction` 與 `FAQPage` 能被辨識（Search Console 的「搜尋外觀」需數日才會反映）。

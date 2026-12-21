@@ -39,6 +39,8 @@ You can [change or withdraw consent](/en/cookie-settings/) whenever you wish, or
 
 The guide links to Google Maps, government tourism pages, transit operators and other sources. Some pages may embed a Google map. Third parties may process connection and device information when you open their sites or load their embeds, under their own privacy policies.
 
+Marked Klook affiliate links open Klook. Klook handles clicks, bookings and payments under its own privacy policy. This guide does not take reservations or collect payment details. We may earn a commission on bookings made through a marked link.
+
 ## Purposes and sharing
 
 Technical data is used to serve and secure the website. Analytics data, where consented to, helps us assess content and navigation. We do not operate a business selling personal data. Hosting, analytics and embedding providers may process the data necessary to perform their services.
